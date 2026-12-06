@@ -1,0 +1,6 @@
+{
+  "name": "SafeWorld AI",
+  "description": "SafeWorld AI — sun'iy intellekt asosidagi jamoat xavfsizligi, ob-havo va zilzila monitoringi hamda favqulodda vaziyatlar bo'yicha yo'riqnoma platformasi.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
